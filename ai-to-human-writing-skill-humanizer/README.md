@@ -4,11 +4,20 @@ A Claude Code skill that removes signs of AI-generated writing from text, making
 
 ## Installation
 
-### Recommended (clone directly into Claude Code skills directory)
+### Recommended (symlink from cloned repository)
+
+Since this skill is part of the `claude-skills` repository, the recommended approach is to clone the repository and symlink the skill:
 
 ```bash
+# Clone the full skills repository
+git clone https://github.com/gkv856/claude-skills.git
+cd claude-skills
+
+# Create the Claude Code skills directory if it doesn't exist
 mkdir -p ~/.claude/skills
-git clone https://github.com/gkv856/ai-to-human-writing-skill-humanizer.git ~/.claude/skills/ai-to-human-writing-skill-humanizer
+
+# Symlink this specific skill
+ln -s $(pwd)/ai-to-human-writing-skill-humanizer ~/.claude/skills/
 ```
 
 ### Manual install/update (only the skill file)
@@ -17,7 +26,7 @@ If you already have this repo cloned (or you downloaded `SKILL.md`), copy the sk
 
 ```bash
 mkdir -p ~/.claude/skills/ai-to-human-writing-skill-humanizer
-cp SKILL.md ~/.claude/skills/ai-to-human-writing-skill-humanizer/
+cp ai-to-human-writing-skill-humanizer/SKILL.md ~/.claude/skills/ai-to-human-writing-skill-humanizer/
 ```
 
 ## Usage

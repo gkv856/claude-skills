@@ -22,16 +22,23 @@ When changing behavior/content, treat `SKILL.md` as the source of truth, and upd
 
 ## Common commands
 ### Install the skill into Claude Code
-Recommended (clone directly into Claude Code skills directory):
+Recommended (symlink from cloned repository):
 ```bash
+# Clone the full skills repository
+git clone https://github.com/gkv856/claude-skills.git
+cd claude-skills
+
+# Create the Claude Code skills directory if it doesn't exist
 mkdir -p ~/.claude/skills
-git clone https://github.com/blader/ai-to-human-writing-skill-humanizer.git ~/.claude/skills/ai-to-human-writing-skill-humanizer
+
+# Symlink this specific skill
+ln -s $(pwd)/ai-to-human-writing-skill-humanizer ~/.claude/skills/
 ```
 
 Manual install/update (only the skill file):
 ```bash
 mkdir -p ~/.claude/skills/ai-to-human-writing-skill-humanizer
-cp SKILL.md ~/.claude/skills/ai-to-human-writing-skill-humanizer/
+cp ai-to-human-writing-skill-humanizer/SKILL.md ~/.claude/skills/ai-to-human-writing-skill-humanizer/
 ```
 
 ## How to “run” it (Claude Code)
