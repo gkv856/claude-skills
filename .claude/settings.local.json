@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp -r ai-to-human-writing-skill-humanizer/. writing-communication/ai-to-human-writing-skill-humanizer/)",
+      "Bash(cp -r cover-letter-humanized-writer/. career-job-search/cover-letter-humanized-writer/)",
+      "Bash(rm -rf ai-to-human-writing-skill-humanizer cover-letter-humanized-writer)"
+    ]
+  }
+}

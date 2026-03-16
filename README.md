@@ -6,10 +6,71 @@ Claude Code skills allow you to extend the capabilities of the Claude Code CLI w
 
 ## Available Skills
 
-### ✍️ [AI to Human Writing Skill Humanizer](./ai-to-human-writing-skill-humanizer)
-A skill that helps you detect and remove signs of AI-generated writing from text, making it sound more natural and human. Based on Wikipedia's comprehensive "Signs of AI writing" guide.
+### ✍️ Writing & Communication
+| Skill | Description |
+|-------|-------------|
+| [AI to Human Writing Humanizer](./writing-communication/ai-to-human-writing-skill-humanizer) | Detects and removes 24+ AI writing patterns, making text sound natural and human. Based on Wikipedia's "Signs of AI writing" guide. |
 
-> **To install:** Follow the instructions in the [skill's README](./ai-to-human-writing-skill-humanizer/README.md).
+### 💼 Career & Job Search
+| Skill | Description |
+|-------|-------------|
+| [Cover Letter Writer](./career-job-search/cover-letter-humanized-writer) | Writes tailored cover letters from job description + resume + company context. Applies humanizer as a final pass. |
+
+### 🔬 Research & Analysis
+*No skills yet.*
+
+### 📋 Summarization & Extraction
+*No skills yet.*
+
+### 💻 Coding & Development
+*No skills yet.*
+
+### ⚙️ DevOps & Infrastructure
+*No skills yet.*
+
+### 📊 Data & Analytics
+*No skills yet.*
+
+### 🔒 Security & Review
+*No skills yet.*
+
+### ✏️ Content Creation
+*No skills yet.*
+
+### 🎨 Design & UI/UX
+*No skills yet.*
+
+### 📖 Storytelling & Narrative
+*No skills yet.*
+
+### 🧭 Strategy & Planning
+| Skill | Description |
+|-------|-------------|
+| [Strategic Thinking Frameworks](./strategy-planning/strategic-thinking-frameworks) | 52 decision-making frameworks across 8 categories (Prioritization, Strategy, Creativity, Risk, Teams, etc.). Recommends and applies the right framework(s) for any decision, dilemma, or complex situation. |
+
+### 📣 Marketing & Copywriting
+*No skills yet.*
+
+### 💰 Finance & Reporting
+*No skills yet.*
+
+### ⚖️ Legal & Compliance
+*No skills yet.*
+
+### 🎓 Learning & Education
+*No skills yet.*
+
+### 🤔 Decision Making
+*No skills yet.*
+
+### 🔄 Automation & Pipelines
+*No skills yet.*
+
+### 🧐 Review & Critique
+*No skills yet.*
+
+### 🔁 Transformation
+*No skills yet.*
 
 ---
 
@@ -25,8 +86,9 @@ cd claude-skills
 # Create the Claude Code skills directory if it doesn't exist
 mkdir -p ~/.claude/skills
 
-# Symlink a specific skill (example)
-ln -s $(pwd)/ai-to-human-writing-skill-humanizer ~/.claude/skills/
+# Symlink a specific skill — use the category/skill-name path
+ln -s $(pwd)/writing-communication/ai-to-human-writing-skill-humanizer ~/.claude/skills/ai-to-human-writing-skill-humanizer
+ln -s $(pwd)/career-job-search/cover-letter-humanized-writer ~/.claude/skills/cover-letter-humanized-writer
 ```
 
 You can find specific installation and usage instructions in the `README.md` for each individual skill.
