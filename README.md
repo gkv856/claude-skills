@@ -15,6 +15,7 @@ Claude Code skills allow you to extend the capabilities of the Claude Code CLI w
 | Skill | Description |
 |-------|-------------|
 | [Cover Letter Writer](./career-job-search/cover-letter-humanized-writer) | Writes tailored cover letters from job description + resume + company context. Applies humanizer as a final pass. |
+| [Resume Tailoring](./career-job-search/resume-tailoring) | Tailors resumes to specific job descriptions using company research, experience discovery interviews, and confidence-scored content matching. |
 
 ### 🔬 Research & Analysis
 *No skills yet.*
@@ -89,6 +90,7 @@ mkdir -p ~/.claude/skills
 # Symlink a specific skill — use the category/skill-name path
 ln -s $(pwd)/writing-communication/ai-to-human-writing-skill-humanizer ~/.claude/skills/ai-to-human-writing-skill-humanizer
 ln -s $(pwd)/career-job-search/cover-letter-humanized-writer ~/.claude/skills/cover-letter-humanized-writer
+ln -s $(pwd)/career-job-search/resume-tailoring ~/.claude/skills/resume-tailoring
 ```
 
 You can find specific installation and usage instructions in the `README.md` for each individual skill.

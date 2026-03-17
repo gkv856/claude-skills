@@ -38,6 +38,7 @@ Skills are organized into the following categories:
 ### Career & Job Search
 `career-job-search/`
 - **cover-letter-humanized-writer** — Writes tailored cover letters from job description + resume + company context. Uses `web_search`/`web_fetch`. Depends on the humanizer skill (applies it in Step 4).
+- **resume-tailoring** — Tailors resumes to specific job descriptions using company research, experience discovery interviews, and confidence-scored content matching.
 
 ### Research & Analysis
 `research-analysis/`
